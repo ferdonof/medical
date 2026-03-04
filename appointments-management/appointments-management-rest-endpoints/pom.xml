@@ -14,7 +14,7 @@
     <packaging>pom</packaging>
     <modules>
         <module>appointments-management-rest-endpoints-boot</module>
-        <module>appointments-management-rest-endpoints-handle-appointment</module>
+        <module>appointments-management-rest-endpoints-handle-appointments</module>
     </modules>
 
     <properties>
